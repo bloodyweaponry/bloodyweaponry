@@ -56,4 +56,4 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 </p>
 
 
-[ohh.. the hell! i have a tree! why wont you sign it ](https://colormytree.me/2026/01M9051C069G102WTCB82SZ6YN)
+[secret link ](https://colormytree.me/2026/01M9051C069G102WTCB82SZ6YN)
