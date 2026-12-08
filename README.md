@@ -31,7 +31,7 @@ $\texttt{\color{#ABB1C5FF} im a WPNZ fictionkin! but yes doubles can int}$
 
 $\texttt{\color{#ABB1C5FF}c+h is completely fine!}$
 
-$\texttt{\color{#ABB1C5FF} fndms: calling all villains, dw, wolfwalkers, mandela catalougue nd spookymonth! }$
+$\texttt{\color{#ABB1C5FF} call me fawn or florian! BUT do not call me Ivary or Sol, unless your one of my close friends. }$
 
 $\texttt{\color{#ABB1C5FF}im always offtab, w2j if you want me to see your msgs !!}$
 
