@@ -57,3 +57,10 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 
 
 [secret link ](https://colormytree.me/2026/01M9051C069G102WTCB82SZ6YN)
+
+<details>
+<summary> $\texttt{\color{#ABB1C5FF}.}$</summary>
+ 
+hey man dont look..hey..tf.. personal space here man.
+
+</details>
