@@ -61,6 +61,6 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 <details>
 <summary> $\texttt{\color{#ABB1C5FF}.}$</summary>
  
-hey man dont look..hey..tf.. personal space here man.
+if you assume VICGENT /slash my kid) is my partner, ILL SLAUGHTER you omg dont assume were lovers plspslssslsss i cant count how many times ppl thought we were dating 
 
 </details>
