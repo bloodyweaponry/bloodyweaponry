@@ -33,7 +33,7 @@ $\texttt{\color{#ABB1C5FF}c+h is completely fine!}$
 
 $\texttt{\color{#ABB1C5FF} call me fawn or florian! BUT do not call me Ivary or Sol, unless your one of my close friends. }$
 
-$\texttt{\color{#ABB1C5FF}im always offtab, w2j if you want me to see your msgs !!}$
+$\texttt{\color{#ABB1C5FF}im always offtab, w2i if you want me to see your msgs !!}$
 
 $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry not sorry but you GOTTA go}$
 
