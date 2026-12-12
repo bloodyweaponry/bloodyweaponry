@@ -51,7 +51,6 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 <img src="doyoulikemyswordsword.png" width="700">
 </p>
 
-$\texttt{\color{#ABB1C5FF} Art dev for an upcoming game }$
 
  <p align="center">
 <img src="wpnz banner.png" width="700">
