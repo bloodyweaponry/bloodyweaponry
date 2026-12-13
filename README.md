@@ -57,7 +57,7 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 </p>
 
 
-[support other ppl. ](https://arab.org/)
+
 
 <details>
 <summary> $\texttt{\color{#ABB1C5FF}.}$</summary>
