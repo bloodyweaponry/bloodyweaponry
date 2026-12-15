@@ -72,7 +72,7 @@ IM fine with shipping but you'll have to ask me first!
 
 if you mock people that are struggling then piss off.
 
-yes, i did do harmful thing in the past, I am not a saint. but im #Healing! 
+yes, i did do harmful things in the past, I am not a saint. but im #Healing! 
 
 if your one of my ex friends then just dont talk to me unless you got a problem !
 
