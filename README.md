@@ -59,32 +59,5 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 
 
 
-<details>
-<summary> $\texttt{\color{#ABB1C5FF}DNI list/boundaries}$</summary>
- 
-if you assume VICGENT /slash my kid) is my partner, ILL SLAUGHTER you omg dont assume were lovers plspslssslsss i cant count how many times ppl thought we were dating 
 
-i dont care if you say suggestive jokes, the worst scenario is that ill be freaky back at you/sill
 
-if you genuinely bully people in ANY way just gtfo and do not talk to me, DNI and i mean it.
-
-IM fine with shipping but you'll have to ask me first!
-
-if you mock people that are struggling then piss off.
-
-yes, i did do harmful things in the past, I am not a saint. but im #Healing! 
-
-if your one of my ex friends then just dont talk to me unless you got a problem !
-
-problematic ppl obv dni
-
-racist dni
-
-darksh!ppers dni 
-
-over all if you got serious problems then dont vent to me EVERY single GODDAMN time we hang out, but of course id obviously would love to help you out when im free! 
-
-MOSTLY i am always energetic and LOVE to hang out! ps i can be very overwhelming/draining at times! just tell me to stop if you feel uncomfy!
-
-if you dont int then u hate me/sill
-</details>
