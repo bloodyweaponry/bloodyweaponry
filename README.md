@@ -84,6 +84,6 @@ darksh!ppers dni
 
 over all if you got serious problems then dont vent to me EVERY single GODDAMN time we hang out, but of course id obviously would love to help you out when im free! 
 
-
+MOSTLY i am always energetic and LOVE to hang out! ps i can be very overwhelming/draining at times! just tell me to stop if you feel uncomfy!
 
 </details>
