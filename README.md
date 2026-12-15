@@ -86,4 +86,5 @@ over all if you got serious problems then dont vent to me EVERY single GODDAMN t
 
 MOSTLY i am always energetic and LOVE to hang out! ps i can be very overwhelming/draining at times! just tell me to stop if you feel uncomfy!
 
+if you dont int then u hate me/sill
 </details>
