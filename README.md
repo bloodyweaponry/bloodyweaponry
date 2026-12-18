@@ -42,7 +42,7 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 <img align="left" width="200" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/a72e7b87c4e9fe002b9dcd65241ada45459e0dc3/moww.png">
 
 
-[VICGENT](https://github.com/VICGENT) - $\texttt{\color{#ABB1C5FF} the katie to my wpnz!!}$ $\texttt{\color{#7E7F99FF} SLASH PLATONIC.}$
+[GUNSNPUZZLE5](https://github.com/VICGENT) - $\texttt{\color{#ABB1C5FF} the katie to my wpnz!!}$ $\texttt{\color{#7E7F99FF} SLASH PLATONIC.}$
 
 [Pixelbrickz](https://github.com/Pixelbrickz) - $\texttt{\color{#ABB1C5FF} the Toomp to my wpnz!}$ $\texttt{\color{#7E7F99FF} SLASH PLATONIC.}$
 
