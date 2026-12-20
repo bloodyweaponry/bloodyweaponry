@@ -31,7 +31,7 @@ $\texttt{\color{#ABB1C5FF} im a WPNZ fictionkin! but yes doubles can int}$
 
 $\texttt{\color{#ABB1C5FF}c+h is completely fine!}$
 
-$\texttt{\color{#ABB1C5FF} call me WPNZ or florian! BUT do not call me Ivary or Sol, unless your one of my close friends. }$
+$\texttt{\color{#ABB1C5FF} call me WPNZ, SOLROS or GUNPOWDER! BUT do not call me Ivary unless your one of my close friends. }$
 
 $\texttt{\color{#ABB1C5FF}im always offtab, w2i if you want me to see your msgs !!}$
 
