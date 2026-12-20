@@ -51,6 +51,20 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 <img src="doyoulikemyswordsword.png" width="700">
 </p>
 
+<details>
+<summary> $\texttt{\color{#ABB1C5FF}boundaries!}$</summary>
+
+ $\texttt{\color{#ABB1C5FF}use tonetags with me, unfortunately im short tempered and i could EASILY get pissed off.}$
+ $\texttt{\color{#ABB1C5FF}unless your one of my close friends, i couldnt care less!}$
+
+ $\texttt{\color{#ABB1C5FF}c+h is totally fine!}$
+
+ $\texttt{\color{#ABB1C5FF}PLEASE ask b4 int in roleplays, i genuinely HATE it when people randomly gets into my business/sill }$
+
+ $\texttt{\color{#ABB1C5FF}if you have boundaries PLEASE tell me it or remind me!! i wouldnt want to trigger any1!}$ 
+
+ $\texttt{\color{#ABB1C5FF}anger issues/short tempered, iwc if stranger}$
+</details>
 
  <p align="center">
 <img src="wpnz banner.png" width="700">
