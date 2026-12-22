@@ -47,6 +47,9 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 [Pixelbrickz](https://github.com/Pixelbrickz) - $\texttt{\color{#ABB1C5FF} the Toomp to my wpnz!}$ $\texttt{\color{#7E7F99FF} SLASH PLATONIC.}$
 
 [gunshxw](https://github.com/gunshxw) - $\texttt{\color{#ABB1C5FF} the Puzzles to my wpnz!}$ 
+
+[pear1ette](https://github.com/pear1ette) - $\texttt{\color{#ABB1C5FF} the Zack to my wpnz!}$ $\texttt{\color{#7E7F99FF} SLASH PLATONIC.}$
+
  <p align="center">
 <img src="doyoulikemyswordsword.png" width="700">
 </p>
