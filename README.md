@@ -66,7 +66,9 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 
  $\texttt{\color{#ABB1C5FF}if you have boundaries PLEASE tell me it or remind me!! i wouldnt want to trigger any1!}$ 
 
- $\texttt{\color{#ABB1C5FF}anger issues/short tempered, iwc if stranger}$
+ $\texttt{\color{#ABB1C5FF}anger issues/short tempered }$
+
+  $\texttt{\color{#ABB1C5FF} idc if you take inspo out of my github but you HAVE to ask to take inspo if its my Ponytown skins! }$
 </details>
 
  <p align="center">
