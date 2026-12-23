@@ -68,7 +68,7 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 
   $\texttt{\color{#ABB1C5FF} idc if you take inspo out of my github but you HAVE to ask to take inspo if its my Ponytown skins! }$
 
-   $\texttt{\color{#ABB1C5FF} genuinely dont joke about p#dos/n#zi/problematic and serious topics around me. just expect me to ignore you the entire time.}$
+   $\texttt{\color{#ABB1C5FF} genuinely dont joke about p3dos/n@zi/problematic and serious topics around me. just expect me to ignore you the entire time.}$
 
 </details>
 
