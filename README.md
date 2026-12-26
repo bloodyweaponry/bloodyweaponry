@@ -66,9 +66,10 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 
  $\texttt{\color{#ABB1C5FF}anger issues/short tempered }$
 
-  $\texttt{\color{#ABB1C5FF} idc if you take inspo out of my github but you HAVE to ask to take inspo if its my Ponytown skins! }$
+  $\texttt{\color{#ABB1C5FF} genuinely im so sorry if my grammar is ass i dont recheckwhat i type most of the times }$
 
    $\texttt{\color{#ABB1C5FF} genuinely dont joke about p3dos/n@zi/problematic and serious topics around me. just expect me to ignore you the entire time.}$
+
 
 </details>
 
