@@ -68,7 +68,7 @@ $\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry
 
   $\texttt{\color{#ABB1C5FF} genuinely im so sorry if my grammar is ass i dont recheckwhat i type most of the times }$
 
-   $\texttt{\color{#ABB1C5FF} genuinely dont joke about p3dos/n@zi/problematic and serious topics around me. just expect me to ignore you the entire time.}$
+   $\texttt{\color{#ABB1C5FF} dont joke about p3dos/n@zi/problematic and serious topics around me. just expect me to ignore you the entire time.}$
 
 
 </details>
